@@ -1,0 +1,27 @@
+sweep of cable_holder.scad — 25 cases — 2026-12-12 13:10 — engine openscad-fast — label: defaults
+PASS   defaults                                    0.9s  
+PASS   part=coupon_socket                          1.9s  check_stl warn: 5 ledge(s) overhanging at most 1.5 mm (chamfer steps, set-back edges): printable, listed only
+PASS   plate_t=min(16)                             1.0s  
+PASS   plate_t=max(22)                             0.9s  
+PASS   plate_t=18                                  0.9s  
+PASS   plate_t=19                                  0.9s  
+PASS   plate_t=21                                  0.9s  
+PASS   notch_w=min(14)                             1.0s  
+PASS   notch_w=15                                  0.9s  
+PASS   lip_h=max(20)                               0.9s  
+PASS   lip_h=17                                    0.9s  
+PASS   lip_h=18                                    1.0s  
+PASS   lip_h=19                                    0.9s  
+PASS   comb_n=min(2)                               0.9s  
+PASS   comb_n=3                                    0.9s  
+PASS   slot_w=min(8)                               0.9s  
+PASS   slot_w=9                                    0.9s  
+PASS   slot_d=min(20)                              1.0s  
+PASS   slot_d=max(34)                              1.0s  
+PASS   slot_d=24                                   1.0s  
+PASS   slot_d=31                                   1.0s  
+PASS   comb_t=min(10)                              0.9s  
+PASS   comb_t=max(16)                              0.9s  
+PASS   comb_t=13                                   0.9s  
+PASS   comb_t=15                                   1.0s  
+SUMMARY: 25 PASS, 0 GUARD, 0 FAIL of 25

@@ -1,0 +1,50 @@
+=== export 2026-12-12T08:05:57Z  cable_holder v2.0
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+ok    socket_test  cable_holder_socket_test_v2.0.stl  [part="socket_test"]
+      context views: as for holder (img/cable_holder_holder_context.png)
+FAIL customizer cable_holder_customizer.scad — see the messages above (no Customizer file ships without its header)
+=== done, exit 1  (exporter: /usr/local/bin/openscad-fast)
+=== export 2026-12-12T08:07:04Z  cable_holder v2.0
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+ok    socket_test  cable_holder_socket_test_v2.0.stl  [part="socket_test"]
+      context views: as for holder (img/cable_holder_holder_context.png)
+FAIL customizer cable_holder_customizer.scad — see the messages above (no Customizer file ships without its header)
+=== done, exit 1  (exporter: /usr/local/bin/openscad-fast)
+=== export 2026-12-12T08:08:18Z  cable_holder v2.0
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+ok    coupon_socket  cable_holder_coupon_socket_v2.0.stl  [part="coupon_socket"]
+      context views: as for holder (img/cable_holder_holder_context.png)
+customizer  cable_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /usr/local/bin/openscad-fast)
+=== export 2026-12-12T08:12:56Z  cable_holder v2.0
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+ok    coupon_socket  cable_holder_coupon_socket_v2.0.stl  [part="coupon_socket"]
+      context views: as for holder (img/cable_holder_holder_context.png)
+customizer  cable_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /usr/local/bin/openscad-fast)
+=== export 2026-12-12T08:13:56Z  cable_holder v2.0  (only: holder)
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.stl  [part="holder"]
+=== done, exit 0  (exporter: /usr/local/bin/openscad-fast)
+=== export 2026-12-12T10:09:01Z  cable_holder v2.0.1
+exporter: OpenSCAD version 2025.07.18  (/usr/local/bin/openscad-fast)
+      second overhang pass (--min-area 0.02): PASS
+ok    holder  cable_holder_holder_v2.0.1.stl  [part="holder"]
+      second overhang pass (--min-area 0.02): PASS
+ok    coupon_socket  cable_holder_coupon_socket_v2.0.1.stl  [part="coupon_socket"]
+      context views: as for holder (img/cable_holder_holder_context.png)
+customizer  cable_holder_customizer.scad  header, widgets and geometry checked
+=== done, exit 0  (exporter: /usr/local/bin/openscad-fast)

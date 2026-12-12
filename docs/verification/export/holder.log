@@ -1,0 +1,13 @@
+ECHO: "HARDWARE none"
+ECHO: "DIMS band_w=37.5064 tooth_w=12 height=102.042"
+ECHO: "CHECK expect_bodies=1"
+Geometries in cache: 9
+Geometry cache size in bytes: 2160392
+CGAL Polyhedrons in cache: 4
+CGAL cache size in bytes: 0
+Total rendering time: 0:00:00.381
+   Top level object is a 3D object (manifold):
+   Genus:      0
+   Vertices:    11841
+   Facets:      23678
+[openscad_manifold] wrote /home/claude/cable_holder/stl/cable_holder_holder_v2.0.1.stl in 0.8 s (Manifold)

@@ -1,0 +1,124 @@
+{
+ "reference": "MSF3Dprinting/Universal-Mounting-System, 3D files/STLs/Front parts/Pulse oximeter holder.stl (commit 0abdf81, 2026-09-06); interface region x 19..73, y >= 51, z >= 80",
+ "dimple_reference": "centre x 46, z 87 (repo frame), 0.8 mm deep, about 2.4 mm across, in the slot floor (y 52)",
+ "parts": {
+  "holder": {
+   "interface_box_volume_mm3": 4656.13,
+   "reference_box_volume_mm3": 4655.75,
+   "difference_volume_mm3": 0.568,
+   "dimple_depth_profile_y": [
+    -0.01,
+    -0.72,
+    -0.8,
+    -0.72,
+    -0.02
+   ],
+   "reference_dimple_profile_y": [
+    -0.01,
+    -0.72,
+    -0.8,
+    -0.71,
+    -0.01
+   ],
+   "back_parts_placed_as_installed": {
+    "Back parts - no support/Double hook extended - no support.stl": {
+     "clash_mm3": 0.02,
+     "reference_front_part_clash_mm3": 0.02
+    },
+    "Back parts - no support/Hook with support - no support.stl": {
+     "clash_mm3": 0.02,
+     "reference_front_part_clash_mm3": 0.02
+    },
+    "Back parts - no support/Single hook - no support.stl": {
+     "clash_mm3": 0.02,
+     "reference_front_part_clash_mm3": 0.02
+    },
+    "Back parts - no support/Wall mount with safety lock - no support.stl": {
+     "clash_mm3": 0.0,
+     "reference_front_part_clash_mm3": 0.0
+    },
+    "Back parts/Double hook extended.stl": {
+     "clash_mm3": 59.369,
+     "reference_front_part_clash_mm3": 59.37
+    },
+    "Back parts/Hook with support.stl": {
+     "clash_mm3": 59.369,
+     "reference_front_part_clash_mm3": 59.37
+    },
+    "Back parts/Single hook.stl": {
+     "clash_mm3": 59.369,
+     "reference_front_part_clash_mm3": 59.37
+    },
+    "Back parts/Vertical attachment 20mm.stl": {
+     "clash_mm3": 0.024,
+     "reference_front_part_clash_mm3": 0.025
+    },
+    "Back parts/Vertical attachment 25mm.stl": {
+     "clash_mm3": 0.024,
+     "reference_front_part_clash_mm3": 0.025
+    },
+    "Back parts/Wall mount with safety lock.stl": {
+     "clash_mm3": 51.616,
+     "reference_front_part_clash_mm3": 51.616
+    }
+   }
+  },
+  "coupon_socket": {
+   "interface_box_volume_mm3": 4656.22,
+   "reference_box_volume_mm3": 4655.75,
+   "difference_volume_mm3": 0.478,
+   "dimple_depth_profile_y": [
+    -0.01,
+    -0.72,
+    -0.8,
+    -0.71,
+    -0.02
+   ],
+   "reference_dimple_profile_y": [
+    -0.01,
+    -0.72,
+    -0.8,
+    -0.71,
+    -0.01
+   ],
+   "back_parts_placed_as_installed": {
+    "Back parts - no support/Double hook extended - no support.stl": {
+     "clash_mm3": 0.02
+    },
+    "Back parts - no support/Hook with support - no support.stl": {
+     "clash_mm3": 0.02
+    },
+    "Back parts - no support/Single hook - no support.stl": {
+     "clash_mm3": 0.02
+    },
+    "Back parts - no support/Wall mount with safety lock - no support.stl": {
+     "clash_mm3": 0.0
+    },
+    "Back parts/Double hook extended.stl": {
+     "clash_mm3": 59.37
+    },
+    "Back parts/Hook with support.stl": {
+     "clash_mm3": 59.37
+    },
+    "Back parts/Single hook.stl": {
+     "clash_mm3": 59.37
+    },
+    "Back parts/Vertical attachment 20mm.stl": {
+     "clash_mm3": 0.024
+    },
+    "Back parts/Vertical attachment 25mm.stl": {
+     "clash_mm3": 0.024
+    },
+    "Back parts/Wall mount with safety lock.stl": {
+     "clash_mm3": 51.616
+    }
+   }
+  }
+ },
+ "wall_mount_safety_lock": {
+  "catch_over_block_top_edge_mm": 1.2,
+  "note": "placed with its contact face 0.2 mm off the block outer face, as the repo models the other back parts; the block top edge is the reference edge (z 120 under the lock in both)"
+ },
+ "method": "Box x \u00b127, y -1..4.05 (includes the 1 mm root layer that holds the dimple), z over the 40 mm interface: volume of the symmetric difference with the reference. Dimple: rays along -y at 5 heights through its centre. Back parts: bump centre on the dimple centre, contact face 0.2 mm off the block outer face; supported versions keep their in-built supports, so they clash with the reference front part by the same volume.",
+ "note_previous_T18": "v2.0 compared sections at 7 heights only for y >= 0.05, so it never looked at the root layer: the dimple was filled by the plate and the check still passed."
+}

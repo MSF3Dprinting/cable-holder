@@ -1,0 +1,498 @@
+{
+ "method": "Sections cut from the release STL every 0.5 mm along the arm, perpendicular to it (and horizontal sections through the hub for the comb case). Skin model: perimeter shell plus sparse infill. Bending from the 3D moment of the load about each section centroid; shell stress = |M_out|/Z_out + |M_in|/Z_in; the arm runs at 45 deg to the horizontal layers, so the stress across the layers is half the shell stress (comb case: fully across). PETG layer bond 15 MPa. Rule: margin >= 10 at the default profile (2 perimeters / 15 %).",
+ "F_N": 50,
+ "layer_bond_MPa": 15,
+ "cases": {
+  "v2.1 option: plate_t 22, wall_under 9": {
+   "height_mm": 111.5,
+   "2 perimeters / 15 %": {
+    "coil weight 3 N, outer place": {
+     "shell_MPa": 0.08,
+     "across_layers_MPa": 0.04,
+     "margin": 379.0,
+     "section_centroid_xz": [
+      60.8,
+      35.5
+     ],
+     "section_mm": [
+      32.4,
+      22.0
+     ],
+     "section_area_mm2": 594,
+     "Z_out_mm3": 706,
+     "Z_in_mm3": 767
+    },
+    "cable pulled down, outer place": {
+     "shell_MPa": 1.32,
+     "across_layers_MPa": 0.66,
+     "margin": 22.7,
+     "section_centroid_xz": [
+      60.8,
+      35.5
+     ],
+     "section_mm": [
+      32.4,
+      22.0
+     ],
+     "section_area_mm2": 594,
+     "Z_out_mm3": 706,
+     "Z_in_mm3": 767
+    },
+    "coil pushed from the front, outer place": {
+     "shell_MPa": 2.68,
+     "across_layers_MPa": 1.34,
+     "margin": 11.2,
+     "section_centroid_xz": [
+      61.7,
+      35.5
+     ],
+     "section_mm": [
+      29.6,
+      22.0
+     ],
+     "section_area_mm2": 567,
+     "Z_out_mm3": 689,
+     "Z_in_mm3": 740
+    },
+    "coil pushed sideways, outer place": {
+     "shell_MPa": 3.01,
+     "across_layers_MPa": 1.51,
+     "margin": 10.0,
+     "section_centroid_xz": [
+      65.1,
+      37.1
+     ],
+     "section_mm": [
+      25.8,
+      22.0
+     ],
+     "section_area_mm2": 516,
+     "Z_out_mm3": 652,
+     "Z_in_mm3": 654
+    },
+    "hand pressing down on an arm tip": {
+     "shell_MPa": 2.45,
+     "across_layers_MPa": 1.23,
+     "margin": 12.2,
+     "section_centroid_xz": [
+      64.5,
+      36.7
+     ],
+     "section_mm": [
+      26.3,
+      22.0
+     ],
+     "section_area_mm2": 522,
+     "Z_out_mm3": 655,
+     "Z_in_mm3": 662
+    },
+    "knock on an arm tip from the front": {
+     "shell_MPa": 5.64,
+     "across_layers_MPa": 2.82,
+     "margin": 5.3,
+     "section_centroid_xz": [
+      63.9,
+      36.3
+     ],
+     "section_mm": [
+      26.8,
+      22.0
+     ],
+     "section_area_mm2": 529,
+     "Z_out_mm3": 660,
+     "Z_in_mm3": 674
+    },
+    "knock on an arm tip from the side": {
+     "shell_MPa": 5.78,
+     "across_layers_MPa": 2.89,
+     "margin": 5.2,
+     "section_centroid_xz": [
+      94.2,
+      66.1
+     ],
+     "section_mm": [
+      17.2,
+      22.0
+     ],
+     "section_area_mm2": 350,
+     "Z_out_mm3": 468,
+     "Z_in_mm3": 367
+    },
+    "hand pressing on the comb front": {
+     "across_layers_MPa": 0.85,
+     "margin": 17.6,
+     "section_height_mm": 25.0,
+     "lever_mm": 55.2,
+     "Z_mm3": 3244
+    }
+   },
+   "4 perimeters / 40 % (bonus, not relied on)": {
+    "coil weight 3 N, outer place": {
+     "shell_MPa": 0.04,
+     "across_layers_MPa": 0.02,
+     "margin": 744.4,
+     "section_centroid_xz": [
+      64.5,
+      36.7
+     ],
+     "section_mm": [
+      26.3,
+      22.0
+     ],
+     "section_area_mm2": 522,
+     "Z_out_mm3": 1190,
+     "Z_in_mm3": 1225
+    },
+    "cable pulled down, outer place": {
+     "shell_MPa": 0.7,
+     "across_layers_MPa": 0.35,
+     "margin": 42.7,
+     "section_centroid_xz": [
+      60.8,
+      35.5
+     ],
+     "section_mm": [
+      32.4,
+      22.0
+     ],
+     "section_area_mm2": 594,
+     "Z_out_mm3": 1287,
+     "Z_in_mm3": 1439
+    },
+    "coil pushed from the front, outer place": {
+     "shell_MPa": 1.47,
+     "across_layers_MPa": 0.74,
+     "margin": 20.4,
+     "section_centroid_xz": [
+      62.5,
+      35.7
+     ],
+     "section_mm": [
+      28.3,
+      22.0
+     ],
+     "section_area_mm2": 551,
+     "Z_out_mm3": 1231,
+     "Z_in_mm3": 1326
+    },
+    "coil pushed sideways, outer place": {
+     "shell_MPa": 1.63,
+     "across_layers_MPa": 0.82,
+     "margin": 18.4,
+     "section_centroid_xz": [
+      65.1,
+      37.1
+     ],
+     "section_mm": [
+      25.8,
+      22.0
+     ],
+     "section_area_mm2": 516,
+     "Z_out_mm3": 1184,
+     "Z_in_mm3": 1208
+    },
+    "hand pressing down on an arm tip": {
+     "shell_MPa": 1.32,
+     "across_layers_MPa": 0.66,
+     "margin": 22.6,
+     "section_centroid_xz": [
+      64.5,
+      36.7
+     ],
+     "section_mm": [
+      26.3,
+      22.0
+     ],
+     "section_area_mm2": 522,
+     "Z_out_mm3": 1190,
+     "Z_in_mm3": 1225
+    },
+    "knock on an arm tip from the front": {
+     "shell_MPa": 3.1,
+     "across_layers_MPa": 1.55,
+     "margin": 9.7,
+     "section_centroid_xz": [
+      63.9,
+      36.3
+     ],
+     "section_mm": [
+      26.8,
+      22.0
+     ],
+     "section_area_mm2": 529,
+     "Z_out_mm3": 1199,
+     "Z_in_mm3": 1249
+    },
+    "knock on an arm tip from the side": {
+     "shell_MPa": 3.35,
+     "across_layers_MPa": 1.67,
+     "margin": 9.0,
+     "section_centroid_xz": [
+      94.2,
+      66.1
+     ],
+     "section_mm": [
+      17.2,
+      22.0
+     ],
+     "section_area_mm2": 350,
+     "Z_out_mm3": 835,
+     "Z_in_mm3": 634
+    },
+    "hand pressing on the comb front": {
+     "across_layers_MPa": 0.46,
+     "margin": 32.9,
+     "section_height_mm": 24.5,
+     "lever_mm": 55.2,
+     "Z_mm3": 6061
+    }
+   }
+  },
+  "v2.0.1 (released geometry; arms identical to v2.0)": {
+   "height_mm": 102.0,
+   "2 perimeters / 15 %": {
+    "coil weight 3 N, outer place": {
+     "shell_MPa": 0.16,
+     "across_layers_MPa": 0.08,
+     "margin": 191.5,
+     "section_centroid_xz": [
+      59.9,
+      28.7
+     ],
+     "section_mm": [
+      21.9,
+      20.0
+     ],
+     "section_area_mm2": 374,
+     "Z_out_mm3": 434,
+     "Z_in_mm3": 405
+    },
+    "cable pulled down, outer place": {
+     "shell_MPa": 2.65,
+     "across_layers_MPa": 1.33,
+     "margin": 11.3,
+     "section_centroid_xz": [
+      61.3,
+      29.2
+     ],
+     "section_mm": [
+      20.2,
+      20.0
+     ],
+     "section_area_mm2": 352,
+     "Z_out_mm3": 416,
+     "Z_in_mm3": 371
+    },
+    "coil pushed from the front, outer place": {
+     "shell_MPa": 4.21,
+     "across_layers_MPa": 2.11,
+     "margin": 7.1,
+     "section_centroid_xz": [
+      60.6,
+      28.9
+     ],
+     "section_mm": [
+      21.0,
+      20.0
+     ],
+     "section_area_mm2": 362,
+     "Z_out_mm3": 424,
+     "Z_in_mm3": 386
+    },
+    "coil pushed sideways, outer place": {
+     "shell_MPa": 5.27,
+     "across_layers_MPa": 2.64,
+     "margin": 5.7,
+     "section_centroid_xz": [
+      63.1,
+      30.4
+     ],
+     "section_mm": [
+      18.9,
+      20.0
+     ],
+     "section_area_mm2": 335,
+     "Z_out_mm3": 405,
+     "Z_in_mm3": 348
+    },
+    "hand pressing down on an arm tip": {
+     "shell_MPa": 4.88,
+     "across_layers_MPa": 2.44,
+     "margin": 6.1,
+     "section_centroid_xz": [
+      62.5,
+      30.0
+     ],
+     "section_mm": [
+      19.2,
+      20.0
+     ],
+     "section_area_mm2": 339,
+     "Z_out_mm3": 407,
+     "Z_in_mm3": 353
+    },
+    "knock on an arm tip from the front": {
+     "shell_MPa": 8.99,
+     "across_layers_MPa": 4.5,
+     "margin": 3.3,
+     "section_centroid_xz": [
+      61.9,
+      29.6
+     ],
+     "section_mm": [
+      19.7,
+      20.0
+     ],
+     "section_area_mm2": 345,
+     "Z_out_mm3": 411,
+     "Z_in_mm3": 361
+    },
+    "knock on an arm tip from the side": {
+     "shell_MPa": 10.38,
+     "across_layers_MPa": 5.19,
+     "margin": 2.9,
+     "section_centroid_xz": [
+      90.2,
+      54.4
+     ],
+     "section_mm": [
+      14.4,
+      20.0
+     ],
+     "section_area_mm2": 247,
+     "Z_out_mm3": 303,
+     "Z_in_mm3": 215
+    },
+    "hand pressing on the comb front": {
+     "across_layers_MPa": 1.13,
+     "margin": 13.2,
+     "section_height_mm": 16.5,
+     "lever_mm": 56.2,
+     "Z_mm3": 2483
+    }
+   },
+   "4 perimeters / 40 % (bonus, not relied on)": {
+    "coil weight 3 N, outer place": {
+     "shell_MPa": 0.09,
+     "across_layers_MPa": 0.05,
+     "margin": 331.6,
+     "section_centroid_xz": [
+      61.9,
+      29.6
+     ],
+     "section_mm": [
+      19.7,
+      20.0
+     ],
+     "section_area_mm2": 345,
+     "Z_out_mm3": 723,
+     "Z_in_mm3": 632
+    },
+    "cable pulled down, outer place": {
+     "shell_MPa": 1.51,
+     "across_layers_MPa": 0.75,
+     "margin": 19.9,
+     "section_centroid_xz": [
+      61.3,
+      29.2
+     ],
+     "section_mm": [
+      20.2,
+      20.0
+     ],
+     "section_area_mm2": 352,
+     "Z_out_mm3": 733,
+     "Z_in_mm3": 654
+    },
+    "coil pushed from the front, outer place": {
+     "shell_MPa": 2.39,
+     "across_layers_MPa": 1.2,
+     "margin": 12.6,
+     "section_centroid_xz": [
+      60.6,
+      28.9
+     ],
+     "section_mm": [
+      21.0,
+      20.0
+     ],
+     "section_area_mm2": 362,
+     "Z_out_mm3": 747,
+     "Z_in_mm3": 682
+    },
+    "coil pushed sideways, outer place": {
+     "shell_MPa": 3.02,
+     "across_layers_MPa": 1.51,
+     "margin": 9.9,
+     "section_centroid_xz": [
+      63.1,
+      30.4
+     ],
+     "section_mm": [
+      18.9,
+      20.0
+     ],
+     "section_area_mm2": 335,
+     "Z_out_mm3": 712,
+     "Z_in_mm3": 606
+    },
+    "hand pressing down on an arm tip": {
+     "shell_MPa": 2.8,
+     "across_layers_MPa": 1.4,
+     "margin": 10.7,
+     "section_centroid_xz": [
+      63.1,
+      30.4
+     ],
+     "section_mm": [
+      18.9,
+      20.0
+     ],
+     "section_area_mm2": 335,
+     "Z_out_mm3": 712,
+     "Z_in_mm3": 606
+    },
+    "knock on an arm tip from the front": {
+     "shell_MPa": 5.11,
+     "across_layers_MPa": 2.55,
+     "margin": 5.9,
+     "section_centroid_xz": [
+      61.9,
+      29.6
+     ],
+     "section_mm": [
+      19.7,
+      20.0
+     ],
+     "section_area_mm2": 345,
+     "Z_out_mm3": 723,
+     "Z_in_mm3": 632
+    },
+    "knock on an arm tip from the side": {
+     "shell_MPa": 6.29,
+     "across_layers_MPa": 3.14,
+     "margin": 4.8,
+     "section_centroid_xz": [
+      90.2,
+      54.4
+     ],
+     "section_mm": [
+      14.4,
+      20.0
+     ],
+     "section_area_mm2": 247,
+     "Z_out_mm3": 522,
+     "Z_in_mm3": 355
+    },
+    "hand pressing on the comb front": {
+     "across_layers_MPa": 0.62,
+     "margin": 24.1,
+     "section_height_mm": 17.0,
+     "lever_mm": 56.3,
+     "Z_mm3": 4523
+    }
+   }
+  }
+ },
+ "note_v2.0.1": "v2.0.1 only adds the UMS locking dimple at the hub centre (x = 0). The arm sections are unchanged (identical arm-region volume); the comb case was recomputed on the v2.0.1 STL."
+}
